@@ -2,7 +2,7 @@
 
 Welcome to my first GitHub repository!
 
-This project is a place to lern and experiment with Git and GitHub.
+This project is a place to learn and experiment with Git and GitHub.
 
 ## Getting Started
 
